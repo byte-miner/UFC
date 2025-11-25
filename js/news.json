@@ -1,0 +1,22 @@
+{
+  "news": [
+    {
+      "title": "UFC 300 Announcement",
+      "description": "Historic fight card announced for UFC 300, featuring three championship bouts.",
+      "image": "https://images.unsplash.com/photo-1579191203631-aa89711ea8dc?auto=format&fit=crop&w=500&q=80",
+      "date": "2024-03-15"
+    },
+    {
+      "title": "New Champion Crowned",
+      "description": "Spectacular knockout victory leads to new champion in lightweight division.",
+      "image": "https://images.unsplash.com/photo-1579191203631-aa89711ea8dc?auto=format&fit=crop&w=500&q=80",
+      "date": "2024-03-10"
+    },
+    {
+      "title": "Rising Star Interview",
+      "description": "Exclusive interview with the UFC's newest sensation after impressive debut.",
+      "image": "https://images.unsplash.com/photo-1579191203631-aa89711ea8dc?auto=format&fit=crop&w=500&q=80",
+      "date": "2024-03-05"
+    }
+  ]
+}

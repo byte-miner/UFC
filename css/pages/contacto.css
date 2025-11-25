@@ -1,0 +1,281 @@
+.contact-hero {
+  height: 40vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url('../../images/young-man-kickboxing-black-copyspace.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  margin-top: 60px;
+}
+
+.contact-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  animation: fadeInUp 1s ease;
+}
+
+.contact-hero p {
+  font-size: 1.2rem;
+  animation: fadeInUp 1s ease 0.2s;
+}
+
+.contact-container {
+  max-width: 1700px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.contact-container>div:last-child {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.info-card {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+  width: 24%;
+  height: 280px;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-card i {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.info-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.location {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.location h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.location-info {
+  border-radius: 1rem;
+  border: 1px solid #e8e8e8;
+  background-color: rgb(255 255 255 / 0.6);
+  padding: 1.5rem;
+}
+
+.location-info:nth-of-type(1) {
+  margin-bottom: 20px;
+}
+
+.location-info h3 {
+  margin-bottom: 20px;
+}
+
+.location-info i {
+  margin-right: 16px;
+  color: var(--primary-color);
+}
+
+.info-card {
+  margin-bottom: 20px;
+}
+
+.info-card p {
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.map-container {
+  padding: 2rem;
+  width: 65%;
+}
+
+.map-container h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+#map {
+  height: 400px;
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #CCC;
+  margin-bottom: 2rem;
+}
+
+form {
+  max-width: 800px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 2rem;
+  border: 1px solid #f5f4f4;
+  border-bottom: 2px solid #efeeee;
+  background-color: #FFFFFF;
+}
+
+form h2 {
+  text-align: center;
+}
+
+.msg-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.msg-info>div {
+  width: 49%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subject {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form input {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+form textarea {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+form label {
+  font-weight: 600;
+}
+
+.send_btn {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  width: 200px;
+  padding: 16px;
+  border-radius: 10px;
+  margin-inline: auto;
+  cursor: pointer;
+  border: 1px solid var(--primary-color);
+  transition: 0.4s;
+}
+
+.send_btn:hover {
+  background-color: white;
+  color: var(--primary-color);
+}
+
+.route-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.route-form h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-group input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.direction-btn {
+  padding: 0.75rem 1.5rem;
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.direction-btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1200px) {
+  .contact-container>div:last-child {
+    flex-direction: column;
+  }
+
+  .location, .map-container {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero h1 {
+    font-size: 2rem;
+  }
+
+  .form-group {
+    flex-direction: column;
+  }
+
+  .direction-btn {
+    width: 100%;
+  }
+
+  .info-card {
+    width: 49%;
+  }
+}
+
+@media (max-width: 640px) {
+  .info-card {
+    width: 100%;
+  }
+}

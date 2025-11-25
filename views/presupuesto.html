@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFC Tickets - Ultimate Fighting Championship</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages/presupuesto.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">UFC</div>
+    <div class="nav-links">
+      <a href="../index.html">Inicio</a>
+      <a href="galeria.html">galería</a>
+      <a href="presupuesto.html" class="active">presupuesto</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="tickets-hero">
+      <h1>Cotización de paquete UFC personalizado</h1>
+      <p>Obtenga una cotización personalizada para experiencias de UFC adaptadas a sus preferencias y presupuesto.</p>
+    </section>
+
+    <section class="tickets-form-container">
+      <form id="ticketForm" class="tickets-form">
+        <div class="form-section contact-info">
+          <h2>Información del contacto</h2>
+          <div class="form-group">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" maxlength="15" required>
+            <span class="error-message" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="surname">Apellido</label>
+            <input type="text" id="surname" name="surname" maxlength="40" required>
+            <span class="error-message" id="surnameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" name="phone" maxlength="9" required>
+            <span class="error-message" id="phoneError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error-message" id="emailError"></span>
+          </div>
+        </div>
+
+        <div class="form-section ticket-options">
+          <h2>Seleccione sus entradas</h2>
+          <div class="form-group">
+            <label for="event">Event</label>
+            <select id="event" name="event" required>
+              <option value="300">UFC 300: Noche de Triple Campeonato ($999)</option>
+              <option value="301">UFC 301: Enfrentamiento internacional ($799)</option>
+              <option value="night">UFC Fight Night: Estrellas en ascenso ($499)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Número de entradas</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+          </div>
+
+          <div class="form-group">
+            <label>Extras</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="extras" value="vip" data-price="299">
+                Reunión VIP y saludo ($299)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="extras" value="merch" data-price="149">
+                Paquete de mercancía oficial ($149)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="extras" value="parking" data-price="49">
+                Estacionamiento VIP ($49)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group total-section">
+            <h3>Importe total: <span id="totalAmount">$0</span></h3>
+          </div>
+
+          <div class="form-group terms-section">
+            <label class="checkbox-label">
+              <input type="checkbox" id="terms" name="terms" required>
+              Acepto los términos y condiciones
+            </label>
+            <span class="error-message" id="termsError"></span>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="submit-btn">Comprar entradas</button>
+            <button type="reset" class="reset-btn">Restablecer formulario</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <div class="footer-info">
+        <p>Sede de la UFC: Enterprise, Nevada</p>
+        <p>Teléfono: (555) 123-4567</p>
+        <p>Correo electrónico: info@ufc.com</p>
+      </div>
+      <div class="legal">
+        <a href="#">política de privacidad</a>
+        <a href="#">Condiciones de servicio</a>
+        <a href="#">Aviso legal</a>
+      </div>
+    </div>
+
+    <div>
+        <h3>© 2025 UFC. All rights reserved.</h3>
+    </div>
+  </footer>
+
+  <script src="../js/presupuesto.js"></script>
+</body>
+</html>
